@@ -4,6 +4,34 @@ A Blazor WebAssembly app for browsing movies. Lists, search, and detail pages co
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
+Live site: [justarunsthing-moviepro.netlify.app](https://justarunsthing-moviepro.netlify.app/)
+
+## Screenshots
+
+Home.
+
+![MoviePro home page](docs/screenshots/home.jpg)
+
+Now Playing.
+
+![Now Playing list](docs/screenshots/now-playing.jpg)
+
+A movie page, with the poster, overview, score, trailer, and cast.
+
+![Movie details](docs/screenshots/movie-details.jpg)
+
+Search for a title from the nav bar.
+
+![Search results for Dune](docs/screenshots/search.jpg)
+
+Favourites stay in this browser.
+
+![Favourites list](docs/screenshots/favourites.jpg)
+
+Themes.
+
+![Theme switcher](docs/screenshots/themes.jpg)
+
 ## What you can do
 
 - Home, with links into the main lists.
