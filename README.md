@@ -45,7 +45,7 @@ Missing posters and profile photos fall back to images in `wwwroot/img`.
 
 ## Run it locally
 
-You need the .NET 8 SDK and a TMDB read access token (the long API Read Access Token, used as a Bearer token).
+You need the .NET 8 SDK and a TMDB read API key.
 
 `wwwroot/appsettings.Development.json` is gitignored. Create it:
 
